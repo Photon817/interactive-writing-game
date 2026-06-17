@@ -1,0 +1,8 @@
+figures/
+├── fig01_single_npu_response.png/pdf    (359KB/60KB)
+├── fig02_multi_npu_sync.png/pdf         (611KB/87KB)
+├── fig03_performance_bars.png/pdf       (106KB/18KB)
+├── fig04_robustness_curves.png/pdf      (277KB/37KB)
+├── fig05_reservoir_projection.png/pdf   (287KB/35KB)
+└── figS1_arnold_tongue.png/pdf          (87KB/22KB)
+results_report.txt
